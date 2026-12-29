@@ -5,6 +5,7 @@ import { useWaiting } from './api';
 import { usePlace } from './guest/place';
 import Way from './guest/Way';
 import Welcome from './Welcome';
+import { named } from './named';
 
 const Join = lazy(() => import('./guest/Join'));
 const Answers = lazy(() => import('./admin/Answers'));
@@ -33,6 +34,6 @@ export default definePterodactylExtension({
                 <Answers user={(data as { params: Record<string, string> }).params.id ?? ''} />
             </Suspense>
         ));
-        screens.register('main', () => import('./admin/Main'), { badge: useWaiting });
+        screens.register('main', named(() => import('./admin/Main')), { badge: useWaiting });
     },
 });

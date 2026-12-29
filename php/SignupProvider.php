@@ -18,6 +18,7 @@ final class SignupProvider extends ExtensionProvider
 {
     public function boot(): void
     {
+        Named::orStop($this->id(), $this->extensionPath());
         $this->loadExtensionTranslations();
         // What the activity log says about sign-ups. The panel reads its own words from files, so ours are files beside them.
         $this->app->make('translation.loader')->addPath($this->extensionPath('resources', 'activity'));

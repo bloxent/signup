@@ -2,7 +2,7 @@
 
 People make their own account on your panel. You decide who may, and what you want to know about them.
 
-Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The page Sign-up with requests that wait for an answer](art/page.webp)
 
@@ -112,15 +112,15 @@ The welcome text stands above the servers until it is closed.
 
 You need Pterodactyl v2.
 
-**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/signup/releases/latest). In the admin area open **Extensions**, press **Install**,
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/bloxent/signup/releases/latest). In the admin area open **Extensions**, press **Install**,
 choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
 
-**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+**With one press.** Our page [Bloxent](https://github.com/bloxent/bloxent#install) in the admin area lists all our extensions, installs and updates them, and goes back when
 you do not like a version. You bring it into the panel once.
 
-**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+**With one line.** [blx](https://github.com/bloxent/bloxent) is our tool for the machine the panel runs on. It installs, updates and takes back:
 
-    byp install https://github.com/byteprinthq/signup
+    blx install https://github.com/bloxent/signup
 
 The panel has to send e-mail, and its queue worker and cron job have to run, as for the panel itself. Without e-mail nobody can confirm an address. You can
 then let people in yourself, under "Not confirmed".
@@ -170,21 +170,21 @@ Mention it in your privacy text.
 
 ## Remove it
 
-    byp remove signup
+    blx remove signup
 
 The requests, answers and invites are deleted with it. The accounts and servers stay. Do not disable the extension first: a disabled one
 cannot clean up after itself, and its two tables (`signup_people`, `signup_invites`) stay behind. If that happened, install it again and remove it while it is on.
 
 ## Build it yourself
 
-    byp dev
+    blx dev
 
 Tests for a panel you can break: `tests/rules.php` asks every address as nobody, as a user and as an administrator, `tests/server.php` makes a real first server,
 `tests/timing.php` measures whether the time of an answer tells that an address is known.
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -198,3 +198,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.

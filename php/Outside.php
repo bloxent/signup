@@ -22,7 +22,7 @@ final class Outside
         $port = $parts['port'] ?? 443;
         $address = self::address($host);
 
-        return Http::withHeaders(['User-Agent' => 'Byteprint-Sign-up/1.0'])
+        return Http::withHeaders(['User-Agent' => 'Bloxent-Sign-up/1.0'])
             ->timeout($seconds)
             ->connectTimeout(5)
             ->withOptions([
